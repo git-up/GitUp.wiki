@@ -4,7 +4,7 @@
 
 One of GitUp most useful feature is commit rewriting. You can use to fix a typo in an old commit, add comments to your source code, apply code review requested changes, etc...
 
-To rewrite a commit, simply select it in the Map view and choose "Rewrite" in the contextual menu or press `W` on the keyboard. Note that your repository must be a clean state before starting a rewrite operations, so [stash](https://forums.gitup.co/t/using-gitup-stashes-view/31) first any pending changes.
+To rewrite a commit, simply select it in the Map view and choose "Rewrite" in the contextual menu or press `W` on the keyboard. Note that your repository must be a clean state before starting a rewrite operations, so [stash](https://github.com/git-up/GitUp/wiki/Using-GitUp-Stashes-View) first any pending changes.
 
 ### Rewriting in Action
 
@@ -38,4 +38,4 @@ When you are done editing the files, just click "Continue..." and provide an upd
 
 ### More Information
 
-- See [this topic](https://forums.gitup.co/t/viewing-diffs-in-gitup/35) to learn more about the diff area
+- See [this topic](https://github.com/git-up/GitUp/wiki/Viewing-Diffs-in-GitUp) to learn more about the diff area

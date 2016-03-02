@@ -8,4 +8,4 @@ Choose "Browse Tags…" in the "Repository" menu to show the Tags pane. Using th
 
 ### Tips
 
-- You can enter [Quick View](http://forums.gitup.co/t/using-gitup-quick-view/45) for the selected tag by pressing <kbd>Spacebar</kbd>
+- You can enter [Quick View](https://github.com/git-up/GitUp/wiki/Using-GitUp-Quick-View) for the selected tag by pressing <kbd>Spacebar</kbd>

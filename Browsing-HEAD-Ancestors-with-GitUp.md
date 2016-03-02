@@ -8,4 +8,4 @@ Choose "Browse HEAD Ancestors…" in the "Repository" menu to show the HEAD Ance
 
 ### Tips
 
-- You can enter [Quick View](http://forums.gitup.co/t/using-gitup-quick-view/45) for the selected ancestor commit by pressing <kbd>Spacebar</kbd>
+- You can enter [Quick View](https://github.com/git-up/GitUp/wiki/Using-GitUp-Quick-View) for the selected ancestor commit by pressing <kbd>Spacebar</kbd>

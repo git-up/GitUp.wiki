@@ -4,7 +4,7 @@
 
 The "Advanced Commit" view is intended for experienced Git users as it lets control precisely how commits are prepared and created through the repository index (aka "staging area") and working directory.
 
-If you want a simpler commit interface, consider using the "[Simple Commit](https://forums.gitup.co/t/using-gitup-simple-commit-view/32)" view instead.
+If you want a simpler commit interface, consider using the "[Simple Commit](https://github.com/git-up/GitUp/wiki/Using-GitUp-Simple-Commit-View)" view instead.
 
 *You can toggle between the "Simple" and "Advanced" commit modes from the GitUp preferences accessible from the "GitUp" menu.*
 
@@ -42,5 +42,5 @@ If you want a simpler commit interface, consider using the "[Simple Commit](http
 
 ### More Information
 
-- See [this topic](https://forums.gitup.co/t/viewing-diffs-in-gitup/35) to learn more about the diff area
-- See [this topic](https://forums.gitup.co/t/handling-merge-conflicts-in-gitup/36) for handling merge conflicts
+- See [this topic](https://github.com/git-up/GitUp/wiki/Viewing-Diffs-in-GitUp) to learn more about the diff area
+- See [this topic](https://github.com/git-up/GitUp/wiki/Handling-Merge-Conflicts-in-GitUp) for handling merge conflicts

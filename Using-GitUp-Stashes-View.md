@@ -28,4 +28,4 @@ Like when using the Git command line interface, if you attempt to apply a stash 
 
 ### More Information
 
-- See [this topic](https://forums.gitup.co/t/viewing-diffs-in-gitup/35) to learn more about the diff area
+- See [this topic](https://github.com/git-up/GitUp/wiki/Viewing-Diffs-in-GitUp) to learn more about the diff area

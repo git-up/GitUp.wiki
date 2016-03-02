@@ -41,4 +41,4 @@ When you are done, just click "Continue..." and provide commit messages for both
 
 ### More Information
 
-- See [this topic](https://forums.gitup.co/t/viewing-diffs-in-gitup/35) to learn more about the diff area
+- See [this topic](https://github.com/git-up/GitUp/wiki/Viewing-Diffs-in-GitUp) to learn more about the diff area

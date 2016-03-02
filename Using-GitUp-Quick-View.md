@@ -2,7 +2,7 @@
 
 ### Overview
 
-Quick View lets you see detailed information and full diff for any commit in the repo. You can enter Quick View by pressing `Spacebar` for the selected commit in the [Map view](http://forums.gitup.co/t/using-gitup-map-view/34), the selected [search results](http://forums.gitup.co/t/using-gitup-search/46), the selected tag in the [tag list](http://forums.gitup.co/t/browsing-tags-with-gitup/47/1), or the selected commit in the HEAD ancestors.
+Quick View lets you see detailed information and full diff for any commit in the repo. You can enter Quick View by pressing `Spacebar` for the selected commit in the [Map view](https://github.com/git-up/GitUp/wiki/Using-GitUp-Map-View), the selected [search results](https://github.com/git-up/GitUp/wiki/Using-GitUp-Search), the selected tag in the [tag list](https://github.com/git-up/GitUp/wiki/Browsing-Tags-with-GitUp), or the selected commit in the HEAD ancestors.
 
 Use the up and down arrow buttons in the toolbar to navigate to the next or previous commit. What is the next or previous commit depends on the context in which Quick View was called. For instance, if called from the Map view, next and previous refer to ancestors and descendants, but for the search results, they refer to the previous or next entry in the result list.
 
@@ -24,4 +24,4 @@ Use the up and down arrow buttons in the toolbar to navigate to the next or prev
 
 ### More Information
 
-- See [this topic](https://forums.gitup.co/t/viewing-diffs-in-gitup/35) to learn more about the diff area
+- See [this topic](https://github.com/git-up/GitUp/wiki/Viewing-Diffs-in-GitUp) to learn more about the diff area

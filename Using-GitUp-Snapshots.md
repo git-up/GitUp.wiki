@@ -12,7 +12,7 @@ Taking and storing snapshots does not affect your repository in any way: snapsho
 
 Start by choosing "Browse Snapshots…" in the "Repository" menu: the right pane that appears provides the list of all snapshots for the repository.
 
-Click on a snapshot to preview it in the map area. You can navigate the map as usual and use features like [Quick View](http://forums.gitup.co/t/using-gitup-quick-view/45). However all editing operations are disabled.
+Click on a snapshot to preview it in the map area. You can navigate the map as usual and use features like [Quick View](https://github.com/git-up/GitUp/wiki/Using-GitUp-Quick-View). However all editing operations are disabled.
 
 If you want to restore the Git repository to the state of the selected snapshot, just click "Restore". That's it!
 

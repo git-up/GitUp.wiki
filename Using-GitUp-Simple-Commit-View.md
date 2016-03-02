@@ -8,7 +8,7 @@ The "Simple Commit" view is intended for Git newcomers as it abstracts the repos
 - Discard all changes in one or more files
 - Create a new commit encompassing all the changed files
 
-If you need to do anything more advanced like manipulating the index changes separately from the working directory ones, committing only some files or some lines, or simply want to mirror how the Git command line interface works, you will want to use the "[Advanced Commit](https://forums.gitup.co/t/using-gitup-advanced-commit-view/33)" view instead.
+If you need to do anything more advanced like manipulating the index changes separately from the working directory ones, committing only some files or some lines, or simply want to mirror how the Git command line interface works, you will want to use the "[Advanced Commit](https://github.com/git-up/GitUp/wiki/Using-GitUp-Advanced-Commit-View)" view instead.
 
 *You can toggle between the "Simple" and "Advanced" commit modes from the GitUp preferences accessible from the "GitUp" menu.*
 
@@ -34,5 +34,5 @@ If you need to do anything more advanced like manipulating the index changes sep
 
 ### More Information
 
-- See [this topic](https://forums.gitup.co/t/viewing-diffs-in-gitup/35) to learn more about the diff area
-- See [this topic](https://forums.gitup.co/t/handling-merge-conflicts-in-gitup/36) for handling merge conflicts
+- See [this topic](https://github.com/git-up/GitUp/wiki/Viewing-Diffs-in-GitUp) to learn more about the diff area
+- See [this topic](https://github.com/git-up/GitUp/wiki/Handling-Merge-Conflicts-in-GitUp) for handling merge conflicts

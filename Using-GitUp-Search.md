@@ -2,7 +2,7 @@
 
 ### Overview
 
-While in [Map view](http://forums.gitup.co/t/using-gitup-map-view/34), use the search field to search for branches and tags by their name, or commits by their message, author or committer, and even diff content.
+While in [Map view](https://github.com/git-up/GitUp/wiki/Using-GitUp-Map-View), use the search field to search for branches and tags by their name, or commits by their message, author or committer, and even diff content.
 
 Select a search result to jump to it in the Map.
 
@@ -30,4 +30,4 @@ Select a search result to jump to it in the Map.
 
 ### Tips
 
-- You can enter [Quick View](http://forums.gitup.co/t/using-gitup-quick-view/45) for the selected result by pressing <kbd>Spacebar</kbd>
+- You can enter [Quick View](https://github.com/git-up/GitUp/wiki/Using-GitUp-Quick-View) for the selected result by pressing <kbd>Spacebar</kbd>

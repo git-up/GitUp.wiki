@@ -4,7 +4,7 @@
 
 The Map view is the core of the GitUp experience. It lets you visualize and understand the history and topology of your Git repository like no other app or tool can.
 
-More than just visualization, GitUp's Map also offers unprecedented editing power to manipulate commits any way you see fit: edit message, delete, re-order, merge, rebase, etc... Editing is not only intuitive, but also faster than with the Git command line, and much safer thanks to full undo / redo support and [persistent snapshots](https://forums.gitup.co/t/using-gitup-snapshots/18).
+More than just visualization, GitUp's Map also offers unprecedented editing power to manipulate commits any way you see fit: edit message, delete, re-order, merge, rebase, etc... Editing is not only intuitive, but also faster than with the Git command line, and much safer thanks to full undo / redo support and [persistent snapshots](https://github.com/git-up/GitUp/wiki/Using-GitUp-Snapshots).
 
 ### Navigating and Customizing the Map
 
@@ -23,7 +23,7 @@ If you select a commit in the map by clicking on it, GitUp will display basic in
 
 ### Commits at a Glance with Quick View
 
-Immediately see detailed information and full diff for any commit by selecting it and pressing <kbd>Spacebar</kbd> to enter [Quick View](http://forums.gitup.co/t/using-gitup-quick-view/45).
+Immediately see detailed information and full diff for any commit by selecting it and pressing <kbd>Spacebar</kbd> to enter [Quick View](https://github.com/git-up/GitUp/wiki/Using-GitUp-Quick-View).
 
 ### Checking Out Branches or Commits
 
@@ -43,7 +43,7 @@ Note that not all operations might be allowed depending on the selected commit: 
 
 > **IMPORTANT:** Some operations have alternate versions which are hidden by default. Press <kbd>Opt</kbd> or <kbd>Ctrl</kbd> while the menu is on-screen to reveal them. For instance, "Diff with HEAD..." becomes "External Diff with HEAD..." letting you view the diff using the external diff tool instead of using GitUp,.
 
-Two operations of particular interest, as they are way more easy to do in GitUp than with the Git command line interface, are [commit rewriting](https://forums.gitup.co/t/rewriting-commits-with-gitup/39) and [commit splitting](https://forums.gitup.co/t/splitting-commits-with-gitup/40).
+Two operations of particular interest, as they are way more easy to do in GitUp than with the Git command line interface, are [commit rewriting](https://github.com/git-up/GitUp/wiki/Rewriting-Commits-with-GitUp) and [commit splitting](https://github.com/git-up/GitUp/wiki/Splitting-Commits-with-GitUp).
 
 > **WARNING:** Many of these editing operations will end up rewriting the history for the commit itself and its descendants which can include one or more branches. Unless you completely know what you're doing, **do not edit commits that have already been pushed to the server and shared with the rest of your team**.
 
