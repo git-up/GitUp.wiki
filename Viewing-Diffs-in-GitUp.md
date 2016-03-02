@@ -1,8 +1,8 @@
-[u]Unified Mode:[/u]
+**Unified Mode:**
 
 [[images/3.png]]
 
-[u]Side-by-Side Mode:[/u]
+**Side-by-Side Mode:**
 
 [[images/4.png]]
 
