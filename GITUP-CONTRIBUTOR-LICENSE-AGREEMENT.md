@@ -2,8 +2,6 @@
 
 > :information_source: This CLA is heavily inspired from the [Discourse one](http://www.discourse.org/cla/).
 
-> :white_check_mark: To indicate your agreement to these terms, be sure to include "**I AGREE TO THE GITUP CONTRIBUTOR LICENSE AGREEMENT**" in the description of your pull request.
-
 ## GitUp Contributor License Agreement
 
 The document below clarifies the terms under which You (the copyright owner or legal entity authorized by the copyright owner), may make "The Contributions" (software, bug fixes, configuration changes, documentation, or any other materials) to "The Work" (GitUp). This license protects You, "The GitUp Owner" (Pierre-Olivier Latour) and licensees; it does not change your rights to use your own contributions for any other purpose.
