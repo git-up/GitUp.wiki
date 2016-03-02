@@ -2,7 +2,7 @@
 
 > :information_source: This CLA is heavily inspired from the [Discourse one](http://www.discourse.org/cla/).
 
-> :white_check_mark: To indicate your agreement to these terms, first sign up for a [GitUp account](https://parse.gitup.co/signup) if needed, then simply reply to this topic saying "**I AGREE TO THE GITUP CONTRIBUTOR LICENSE AGREEMENT**" followed by your full name and GitHub user account name.
+> :white_check_mark: To indicate your agreement to these terms, be sure to include "**I AGREE TO THE GITUP CONTRIBUTOR LICENSE AGREEMENT**" in the description of your pull request.
 
 ## GitUp Contributor License Agreement
 
