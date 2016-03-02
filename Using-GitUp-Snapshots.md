@@ -1,4 +1,4 @@
-[[https://github.com/git-up/GitUp/blob/master/images/1.png]]
+[[https://github.com/git-up/GitUp.wiki/blob/master/images/1.png]]
 
 ### Overview
 
