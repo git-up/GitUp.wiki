@@ -1,5 +1,3 @@
-> GitUp has been around since early 2015, is used regularly by thousands of professional software engineers, and has been demonstrated to be very stable and extremely reliable. In a nutshell, GitUp is no less safe to use for production work than any other Git client.
-
 ## GitUp Limitations and Known Issues
 
 ### Core
