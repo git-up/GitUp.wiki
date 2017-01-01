@@ -5,7 +5,8 @@
  - However GitUp is not presently designed nor optimized for *very* large repositories, especially ones with huge amount of files (e.g. like Google Chromium with 80,000 files), and will be quite slow with them.
 - Only a subset of [Git hooks](http://git-scm.com/docs/githooks) are supported: `pre-commit`, `commit-msg`, `post-commit` and `pre-push`.
  - Since Git hooks are run directly from GitUp instead of being executed from the Terminal's shell like with Git command line, some environment variables will differ and this could affect the behavior of the hooks.
-- GitUp does not run [Git attribute filters](http://git-scm.com/docs/gitattributes) (this includes the new [Git LFS](https://git-lfs.github.com/) from GitHub)
+- GitUp only supports [Git attributes](https://git-scm.com/docs/gitattributes) supported by [libgit2](https://libgit2.github.com/) i.e. `crlf`, `eol`, `text` and `ident`.
+ - GitUp also natively supports [Git LFS](https://git-lfs.github.com/) assuming the command line tool is installed at `/usr/local/bin/git-lfs`.
 - GitUp ignores the actual value of the `core.precomposeUnicode` [Git configuration option](http://git-scm.com/docs/git-config) and assumes it's always true (which should really be the case on OS X anyway).
 - [Git shallow clones](http://www.perforce.com/blog/141218/git-beyond-basics-using-shallow-clones) are not fully supported: fetching may not work in all cases and merges may not either.
 - SSH config files (typically located at `~/.ssh/config`) are ignored by GitUp since it uses libssh2 and not the ssh tool for SSH remote operations.
