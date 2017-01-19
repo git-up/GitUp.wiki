@@ -6,7 +6,7 @@ One of GitUp's most powerful features, but still very intuitive, is commit split
 
 Note that it's not possible to discard changes or add new ones. You can only move changes between the old and new commits.
 
-### Rewriting in Action
+### Splitting in Action
 
 Commit splitting does not modify your repository or working directory in any way until you finish. Just move the changes between the old and new commits and use the diff area to validate what each commit looks like.
 
