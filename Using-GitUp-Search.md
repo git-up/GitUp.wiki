@@ -11,15 +11,15 @@ Select a search result to jump to it in the Map.
 ### Search Syntax
 
 - To search for multiple terms, enter them separated by spaces (equivalent to `AND`), `AND` (uppercase) or `OR` (uppercase)
- - e.g. `alice AND bob` and `alice bob` both return all commits containing "alice" and "bob", while `alice OR bob` returns all commits containing either "alice" or "bob"
+  - e.g. `alice AND bob` and `alice bob` both return all commits containing "alice" and "bob", while `alice OR bob` returns all commits containing either "alice" or "bob"
 - To exclude a term, prefix it by `NOT` (must be uppercase)
- - e.g. `alice NOT bob` returns all commits containing "alice" but not "bob"
+  - e.g. `alice NOT bob` returns all commits containing "alice" but not "bob"
 - You can also search for term prefixes by using `*`
- - e.g. `bob*` returns all commits containing "bob", "bobby", etc...
+  - e.g. `bob*` returns all commits containing "bob", "bobby", etc...
 - To search for entire sentences, use double quotes
- - e.g. `"alice beats bob"` returns all commits containing exactly "alice beats bob"
+  - e.g. `"alice beats bob"` returns all commits containing exactly "alice beats bob"
 - More complex queries can be built using parenthesis
- - e.g. `(bob* OR alice) AND "fixed bug"`
+  - e.g. `(bob* OR alice) AND "fixed bug"`
 
 *Note that search is both case-insensitive and diacritic-insensitive.*
 
